@@ -15,7 +15,8 @@ Why it works for the tired-degen judge:
 - Fresh phrasing: no stars, no Mercury retrograde, no seed phrase,
   no gas-fee arithmetic — the three tropes that dominate the 1,451
   entries already in the field (checked against the competition's
-  submission titles: "frog", "website", "whitepaper", "emoji" appear
+  submission titles: mercury 131, gas 106, stars 46, retrograde 42,
+  seed 24, dust 32; "frog", "website", "whitepaper", "emoji" appear
   0 times; "heart" once, in a different line). A frog coin with no
   website is a specific, concrete degen image, not stock astrology
   and not stock trading slang.
